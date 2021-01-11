@@ -7,8 +7,7 @@ Welcome to the taas-apis wiki!
 > taasapp.jobcandidate.status.selected = rcrm.placed
 > taasapp.jobcandidate.status.rejected = rcrm.rejected
 
-***
-**	              Recruit CRM	         Taas-App	       Connect-app**
+`	              Recruit CRM	         Taas-App	       Connect-app`
 **Job creation**	     No	                   No	                Yes
 **Candidate assign**	Yes (via Zap)	           No	                No
 **Candidate shortlist**	Yes (via Zap)	           Yes (via Zap)	No
