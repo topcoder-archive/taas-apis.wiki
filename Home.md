@@ -16,5 +16,5 @@ Welcome to the taas-apis wiki!
 | Candidate reject | Yes (via Zap)      |  Yes (via Zap)   |   No           |              
 | Candidate selected | Yes (via Zap)      |  No   |   No           |  
 | ResourceBooking | Yes (via Zap)      |  No   |   No           |              
-| TaaS Dashboard  |      |  Yes   |   No           |              
+| TaaS Dashboard  |  No    |  Yes   |   No           |              
 
