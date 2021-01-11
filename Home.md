@@ -6,3 +6,5 @@ Welcome to the taas-apis wiki!
 > taasapp.jobcandidate.status.shortlist  = rcrm.shortlist 
 > taasapp.jobcandidate.status.selected = rcrm.placed
 > taasapp.jobcandidate.status.rejected = rcrm.rejected
+
+
