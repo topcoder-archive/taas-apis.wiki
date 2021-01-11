@@ -8,9 +8,13 @@ Welcome to the taas-apis wiki!
 > taasapp.jobcandidate.status.rejected = rcrm.rejected
 
 
-| Tables        | Recruit CRM           | Recruit CRM  | Connect-app |
+|        | Recruit CRM           | TaaS App | Connect-app |
 | ------------- |:-------------:        |      :-----: |:-----: |
 |Job creation      | No | No |        Yes      |      No       |
-| Candidate assign      | Yes (via Zap)     |   No |     No         |              |
-| Candidate shortlist | Yes (via Zap)      |    $1 |              |              |
+| Candidate assign      | Yes (via Zap)     |   No |     No         |              
+| Candidate shortlist | Yes (via Zap)      |  Yes (via Zap)   |   No           |
+| Candidate reject | Yes (via Zap)      |  Yes (via Zap)   |   No           |              
+| Candidate selected | Yes (via Zap)      |  No   |   No           |  
+| ResourceBooking | Yes (via Zap)      |  No   |   No           |              
+| TaaS Dashboard  |      |  Yes   |   No           |              
 
