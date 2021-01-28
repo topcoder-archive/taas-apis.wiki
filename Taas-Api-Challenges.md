@@ -1,3 +1,19 @@
 
-For ES script updates
-https://www.topcoder.com/challenges/8a2bed05-e102-47db-945c-f165438fb68e
+## TaaS-ES :
+
+***
+
+* Challenge Title: Topcoder TaaS API - Data Scripts
+* Purpose : Script for ES re-index
+* launch-date : 25-Jan-2021
+* link: https://www.topcoder.com/challenges/8a2bed05-e102-47db-945c-f165438fb68e
+
+***
+
+## TaaS-APP
+
+***
+
+* Challenge Title : Topcoder TaaS App - Jobs and Resource Bookings Management
+* launch-date : 28-Jan-2021
+* link : https://www.topcoder.com/challenges/964e5733-6364-4b89-8da7-d5e372b64bfe
