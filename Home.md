@@ -1,4 +1,25 @@
-Welcome to the taas-apis wiki!
+#  Welcome to the taas-apis wiki!
+
+***
+`Candidate Status Mapping`
+taas.jobcandidates and rcrm.candidates.status
+
+**Rejected** 
+* Topcoder Rejected
+* Client Rejected - Screening
+* Client Rejected - Interview
+* Client Rejected - Interview No Show
+* Client Closed Opportunity
+
+**Shortlist**
+* Resume Handoff to Client
+* Schedule Interview
+* Interview Scheduled
+* Interview Rescheduled
+* Phone Screening Organised
+
+***
+
 
 ## Job Candidates - recruit CRM Status Mapping
 
@@ -17,4 +38,3 @@ Welcome to the taas-apis wiki!
 | Candidate selected | Yes (via Zap)      |  No   |   No           |  
 | ResourceBooking | Yes (via Zap)      |  No   |   No           |              
 | TaaS Dashboard  |  No    |  Yes   |   No           |              
-
