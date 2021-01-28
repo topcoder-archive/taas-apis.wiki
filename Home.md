@@ -17,6 +17,7 @@ taas.jobcandidates and rcrm.candidates.status
 * Interview Scheduled
 * Interview Rescheduled
 * Phone Screening Organised
+* Shortlist
 
 ***
 
