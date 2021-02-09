@@ -1,4 +1,8 @@
-#  Welcome to the taas-apis wiki!
+#  Welcome to the TaaS - Scope, Status and permissions wiki
+
+### Permission for TaaS-Api
+https://github.com/topcoder-platform/taas-apis/issues/72
+
 
 ***
 `Candidate Status Mapping`
