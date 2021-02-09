@@ -1,7 +1,11 @@
-#  Welcome to the TaaS - Scope, Status and permissions wiki
+#  Welcome to the TaaS - Roles, Scope, Status and permissions wiki
 
 ### Permission for TaaS-Api
+These permission are already implemented at `taas-app` and `taas-api`
+
 https://github.com/topcoder-platform/taas-apis/issues/72
+
+`Connect` and `TaaS-App` certain roles and scope might  overlapp or need to be streamlined, this discussion  pending.
 
 
 ***
