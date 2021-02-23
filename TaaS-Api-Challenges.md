@@ -8,9 +8,7 @@
 (similar connect project member invite)
 * launch-date : 28-Feb-2021
 * link: https://www.topcoder.com/challenges/6d68c1f8-95b4-47da-b285-3fe988b529c3
-
-
-
+* Enhancement/issue link : https://github.com/topcoder-platform/taas-app/issues/14#
 
 ## TaaS-ES :
 
