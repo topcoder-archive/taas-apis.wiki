@@ -4,7 +4,8 @@
 ***
 
 * Challenge Title: Topcoder TaaS App - Member Management
-* Purpose : Add member to TaaS teams (project)
+* Purpose : Add member to TaaS teams (project) 
+(similar connect project member invite)
 * launch-date : 28-Feb-2021
 * link: https://www.topcoder.com/challenges/6d68c1f8-95b4-47da-b285-3fe988b529c3
 
