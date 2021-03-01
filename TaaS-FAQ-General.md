@@ -26,6 +26,6 @@ refer https://github.com/topcoder-platform/taas-app/issues/125
 **I cannot see `memberRate` at Taas App**
 * _`memberRates` are confidential, only customer of the project and TaaS admin (`bookingmanager`) has full access to all fields_
 
-**I can see all project/teams taas-app**
+**I can see all project/teams at `taas-app` even though i am a normal `topcoder user`**
 
-You can see all projects in Connect App on Production, even though `user` is not a member of the project.This is because the user might have connect manager role.  `Booking Manager` is a general role like `Connect Manager` if user has that role, then user can access any Team in TaaS App
+* In this issues, user also had `connect manager` hence user was able to see all `projects`. Always check what kind of `role` access you have, Note that, You can see all projects in Connect App, even though `user` is not a member of the project.This is because the user might have connect manager role.  `Booking Manager` is a general role like `Connect Manager` if user has that role, then user can access any Team in TaaS App
