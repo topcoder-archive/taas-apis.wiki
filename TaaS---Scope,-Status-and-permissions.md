@@ -9,13 +9,13 @@ https://github.com/topcoder-platform/taas-apis/issues/72
 ***
 ### TaaS member Invite Scopes.
 
-read:project-invites for #138
+read:project-invites for https://github.com/topcoder-platform/taas-apis/issues/138
 
-write:project-invites - not needed at the moment, but just in case for #148
+write:project-invites - not needed at the moment, but just in case for https://github.com/topcoder-platform/taas-apis/issues/148
 
-read:project-members for #138
+read:project-members for https://github.com/topcoder-platform/taas-apis/issues/138
 
-write:project-members for #148
+write:project-members for https://github.com/topcoder-platform/taas-apis/issues/148
 
 ***
 `Candidate Status Mapping`
