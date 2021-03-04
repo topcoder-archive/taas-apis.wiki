@@ -6,7 +6,16 @@ These permission are already implemented at `taas-app` and `taas-api`
 https://github.com/topcoder-platform/taas-apis/issues/72
 
 `Connect` and `TaaS-App` certain roles and scope might  overlapp or need to be streamlined, this discussion  pending.
+***
+### TaaS member Invite Scopes.
 
+read:project-invites for #138
+
+write:project-invites - not needed at the moment, but just in case for #148
+
+read:project-members for #138
+
+write:project-members for #148
 
 ***
 `Candidate Status Mapping`
