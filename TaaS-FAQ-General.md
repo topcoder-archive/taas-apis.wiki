@@ -24,8 +24,8 @@ refer https://github.com/topcoder-platform/taas-app/issues/125
 
 7. At front-end, check if isApplicationPageActive=true if yes, disable job description editing as it is already reviewed by RCRM manager and posted to website and add (“You may not edit a Job Description that is currently posted to Topcoder.com. Please contact support@topcoder.com.“)
 
-* RCRM.`enable job application = true`, `taasapp.job.isApplicationPageActive=true`,  `job description` **cannot** be edited at taasapp. job posted to https://www.topcoder.com/gigs/212xxxx
-* RCRM.`enable job application = false` `taasapp.job.isApplicationPageActive=false`,  `job description` **CAN** be edited at taasapp, job **cannot** be seen at **gig** page
+* RCRM.`enable job application = true`, `taasapp.job.isApplicationPageActive=true`,  `job description` cannot be edited at taasapp and  job will be posted to https://www.topcoder.com/gigs/212xxxx
+* RCRM.`enable job application = false` `taasapp.job.isApplicationPageActive=false`,  `job description` CAN be edited at taasapp and job cannot be seen at gigs page
 ***
 **On button click on `Open in connect` on TaaS Home page, gives 404 error**
 * _This could be due to role issue. Currently only `bookingmanager` and `connectmanager` is having full access both to connect and taas app_.
