@@ -67,6 +67,16 @@ taas.jobcandidates and rcrm.candidates.status
 | `closed` | Job is completed and not active anymore. |
 | `cancelled` | Job is cancelled for some reason **before actual start**. In case even part of the Job is done we should use status `closed`. |
 
+### Job Status Transition Rules
+
+| Alowed Transition from | Status | Allowed Transition to |
+|--|--|--|
+| `any` → | `in-review` | → `any` |
+| `any` → | `sourcing` | → `any` |
+| `any` → | `assigned` | → `any` |
+| `any` → | `closed` | ❓ → `any` - we can reopen it again, right? |
+| `any` → | `cancelled` | ❓ → `any` - we can reopen it again, right? |
+
 ## Resource Booking (RB) Status
 
 | Status | Description |
@@ -76,3 +86,14 @@ taas.jobcandidates and rcrm.candidates.status
 | `assigned` | RB is assigned to the job (and can actively work on it). |
 | `closed` | RB has completed its work for the Job and is closed (non-active) now. |
 | `cancelled` | RB was cancelled together with the Job **before actual start**. In case resource did at least some part of the job, we should use status `closed`. |
+
+### Resource Booking (RB) Transition Rules
+
+| Alowed Transition from | Status | Allowed Transition to |
+|--|--|--|
+| `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `in-review` | → `any` |
+| `any` → | `sourcing` | → `any` |
+| `any` → | `assigned` | → `any` |
+| `any` → | `closed` | ❓ → `any` - we can reopen it again, right? (❓ Not allowed if all payments are not done yet.) |
+| `any` → | `cancelled` | ❓ → `any` - we can reopen it again, right? (❓ Not allowed if some payment was already done for any WorkPeriod.) |
+
