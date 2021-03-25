@@ -83,3 +83,39 @@ taas.jobcandidates and rcrm.candidates.status
 | `partially-completed` | Payment is completed partially. |
 | `completed ` | Payment is fully completed. |
 | `cancelled` | Payment was done at first but cancelled after. |
+
+## Work Period (WP) Automation Logic
+
+We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of the time when ResourceBooking is `assigned` to the job and actively works on it.
+
+### ResourceBooking is "assigned"
+
+Imagine we have a ResourceBooking (i. e. member) assigned for some work from the `1st March 2021` till `30th March 2021`:
+
+```
+ March 2021
+
+ Mo Tu We Th Fr Sa Su
+  ˯
+  1  2  3  4  5  6  7 
+  8  9 10 11 12 13 14 
+ 15 16 17 18 19 20 21 
+ 22 23 24 25 2 28 
+ 29 30 31         
+    ˄
+```
+
+In such case, we have to create for this `ResourceBooking` 5 WorkPeriods to cover all this time.
+
+**Each `WorkPeriod` should ALWAYS represent 1 FULL week from Monday to Sunday** and `daysWorked` define how many days the member worked at that week.
+
+In the situation above, we have to create 5 WorkPeriods:
+```
+1. startDate="2020-03-01" endDate="2020-03-07" daysWorked=5
+2. startDate="2020-03-08" endDate="2020-03-14" daysWorked=5
+3. startDate="2020-03-15" endDate="2020-03-21" daysWorked=5
+4. startDate="2020-03-22" endDate="2020-03-28" daysWorked=5
+5. startDate="2020-03-29" endDate="2020-04-04" daysWorked=2
+```
+
+NOTE, that `WorkPeriod` 5 represents the FULL week from `Monday 29 March` till `Sunday 4 April`, but we set that in that week member worked only 2 days,because `ResourceBooking` was assigned only until 30 March.
