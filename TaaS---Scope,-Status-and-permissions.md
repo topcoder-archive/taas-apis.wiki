@@ -119,3 +119,13 @@ In the situation above, we have to create 5 WorkPeriods:
 ```
 
 NOTE, that `WorkPeriod` 5 represents the FULL week from `Monday 29 March` till `Sunday 4 April`, but we set that in that week member worked only 2 days,because `ResourceBooking` was assigned only until 30 March.
+
+### ResourceBooking is "cancelled"
+
+We should not allow cancelling Resource Booking if at least one payment was already processed or scheduled for at least one of the Work Period of the Resource Booking. If at least some work was done and paid we should `close` the Resource Booking in such case.
+
+### ResourceBooking `startDate` or `endDate` is changed
+
+- If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then no problem. We just increase `daysWorked` in the corresponding WorkPeriods or create new WorkPeriod if new weeks added to the Resource Booking.
+- If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then we would have to reduce the `daysWorked` in the corresponding WorkPeriods or remove WoekPeriods if weeks was fully removed from the Resource Booking.
+  - CONSTRAINT: we should allow reduce `daysWorked` or delete WorkPeriod if the payment for such WorkPeriod was already scheduled or processed, even if partial. In such case if we try to change the dates for the Resource Booking we should return error.
