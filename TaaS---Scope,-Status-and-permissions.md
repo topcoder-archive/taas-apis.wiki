@@ -56,3 +56,23 @@ taas.jobcandidates and rcrm.candidates.status
 | Candidate selected | Yes (via Zap)      |  No   |   No           |  
 | ResourceBooking | Yes (via Zap)      |  No   |   No           |              
 | TaaS Dashboard  |  No    |  Yes   |   No           |              
+
+## Job Status
+
+| Status | Description |
+|--|--|
+| `in-review` | Job is created by the Customer and waiting for the Topcoder staff to approve it. |
+| `sourcing` | Job is reviewed by Topcoder staff and we are looking for the resources to fulfill the needs. |
+| `assigned` | All the resources needed for the job are assigned. |
+| `closed` | Job is completed and not active anymore. |
+| `cancelled` | Job is cancelled for some reason **before actual start**. In case even part of the Job is done we should use status `closed`. |
+
+## Resource Booking (RB) Status
+
+| Status | Description |
+|--|--|
+| `in-review` | ❓ - do we need it for RB? |
+| `sourcing` |❓ - do we need it for RB? |
+| `assigned` | RB is assigned to the job (and can actively work on it). |
+| `closed` | RB has completed its work for the Job and is closed (non-active) now. |
+| `cancelled` | RB was cancelled together with the Job **before actual start**. In case resource did at least some part of the job, we should use status `closed`. |
