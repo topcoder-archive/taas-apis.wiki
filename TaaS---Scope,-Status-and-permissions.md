@@ -129,3 +129,24 @@ We should not allow cancelling Resource Booking if at least one payment was alre
 - If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then no problem. We just increase `daysWorked` in the corresponding WorkPeriods or create new WorkPeriod if new weeks added to the Resource Booking.
 - If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then we would have to reduce the `daysWorked` in the corresponding WorkPeriods or remove WoekPeriods if weeks was fully removed from the Resource Booking.
   - ⚠️ CONSTRAINT: we should NOT allow deleting WorkPeriod if the payment for such WorkPeriod was already scheduled or processed, even if partial payment. In such case if we try to change the dates for the Resource Booking we should return an error.
+
+Example for the CONSTRAINT:
+
+We have a Resource Booking with Start `1 March 2021` and End `30 March 2021`. And we have 5 corresponding Work Periods: 4 already paid, and 1 not yet paid.
+
+```
+March 2021
+
+ Mo Tu We Th Fr Sa Su
+  ˯
+  1  2  3  4  5  6  7    <- Work Period 1 - PAID
+  8  9 10 11 12 13 14    <- Work Period 2 - PAID
+ 15 16 17 18 19 20 21    <- Work Period 3 - PAID
+ 22 23 24 25 26 27 28    <- Work Period 4 - PAID
+ 29 30 31                <- Work Period 5 - NOT paid
+    ˄
+```
+
+We allow reducing ResourceBooking End to `28 March`. As a result Work Period 5 would be removed, which is fine because it’s not paid yet.
+
+But we don’t allow reducing ResourceBooking End to `21 March` because this would result in deleting Work Period 4 which was already paid.
