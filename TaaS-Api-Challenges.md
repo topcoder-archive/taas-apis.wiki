@@ -1,4 +1,8 @@
-
+## Topcoder WorkPeriod - 1st Challenge.
+* Challenge Title: Topcoder TaaS API - Work Periods.
+* Purpose : Create Workperiod 
+* Launch Date : 25-Mar-2021
+* https://www.topcoder.com/challenges/3779f061-9471-4b87-9b7e-d91589b77aa6
 
 ## Topcoder TaaS App - Member Management :
 ***
