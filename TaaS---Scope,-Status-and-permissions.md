@@ -81,8 +81,6 @@ taas.jobcandidates and rcrm.candidates.status
 
 | Status | Description |
 |--|--|
-| `in-review` | ❓ - do we need it for RB? |
-| `sourcing` |❓ - do we need it for RB? |
 | `assigned` | RB is assigned to the job (and can actively work on it). |
 | `closed` | RB has completed its work for the Job and is closed (non-active) now. |
 | `cancelled` | RB was cancelled together with the Job **before actual start**. In case resource did at least some part of the job, we should use status `closed`. |
@@ -91,8 +89,6 @@ taas.jobcandidates and rcrm.candidates.status
 
 | Alowed Transition from | Status | Allowed Transition to |
 |--|--|--|
-| `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `in-review` | → `any` |
-| `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `sourcing` | → `any` |
 | `any` → | `assigned` | → `any` |
 | `any` → (❓ Not allowed if all payments are not done yet.) | `closed` | ❓ → `any` - we can reopen it again, right? |
 | `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `cancelled` | ❓ → `any` - we can reopen it again, right? |
