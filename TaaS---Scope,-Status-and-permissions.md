@@ -92,8 +92,8 @@ taas.jobcandidates and rcrm.candidates.status
 | Alowed Transition from | Status | Allowed Transition to |
 |--|--|--|
 | `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `in-review` | → `any` |
-| `any` → | `sourcing` | → `any` |
+| `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `sourcing` | → `any` |
 | `any` → | `assigned` | → `any` |
-| `any` → | `closed` | ❓ → `any` - we can reopen it again, right? (❓ Not allowed if all payments are not done yet.) |
-| `any` → | `cancelled` | ❓ → `any` - we can reopen it again, right? (❓ Not allowed if some payment was already done for any WorkPeriod.) |
+| `any` → (❓ Not allowed if all payments are not done yet.) | `closed` | ❓ → `any` - we can reopen it again, right? |
+| `any` → (❓ Not allowed if some payment was already done for any WorkPeriod.) | `cancelled` | ❓ → `any` - we can reopen it again, right? |
 
