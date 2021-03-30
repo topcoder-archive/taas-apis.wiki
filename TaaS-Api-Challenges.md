@@ -4,6 +4,16 @@
 * Launch Date : 25-Mar-2021
 * https://www.topcoder.com/challenges/3779f061-9471-4b87-9b7e-d91589b77aa6
 
+## Fast Topcoder TaaS Admin App Design Challenge
+* Purpose : Design for Workperiod
+* launch Date : 29-March-2021
+* https://www.topcoder.com/challenges/2377359a-57f3-449a-bdb9-946c7740f49a
+
+## Topcoder TaaS API - Work Period Payments
+* Purpose : Work Period Payments API
+* launch Date : 05-April-2021
+* https://www.topcoder.com/challenges/e194c48c-9ba9-424d-a82d-1348a780af8d
+
 ## Topcoder TaaS App - Member Management :
 ***
 
