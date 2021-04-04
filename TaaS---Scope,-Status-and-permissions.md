@@ -84,7 +84,7 @@ taas.jobcandidates and rcrm.candidates.status
 | `completed ` | Payment is fully completed. |
 | `cancelled` | Payment was done at first but cancelled after. |
 
-## Work Period (WP) Automation Logic
+## Work Period (WP) Automation and Constraints
 
 We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of the time when ResourceBooking is `assigned` to the job and actively works on it.
 
@@ -118,11 +118,15 @@ In the situation above, we have to create 5 WorkPeriods:
 5. startDate="2020-03-29" endDate="2020-04-04" daysWorked=2
 ```
 
-NOTE, that `WorkPeriod` 5 represents the FULL week from `Monday 29 March` till `Sunday 4 April`, but we set that in that week member worked only 2 days,because `ResourceBooking` was assigned only until 30 March.
+NOTE, that `WorkPeriod` 5 represents the FULL week from `Monday 29 March` till `Sunday 4 April`, but we set that in that week member worked only 2 days, because `ResourceBooking` was assigned only until 30 March.
 
-### ResourceBooking is "cancelled"
+### WorkPeriod deleting
 
-We should not allow cancelling Resource Booking if at least one payment was already processed or scheduled for at least one of the Work Period of the Resource Booking. If at least some work was done and paid we should `close` the Resource Booking in such case.
+We should not allow deleting WorkPeriod if we fully or partially paid for it, i. e. if its `paymentStatus` is `partially-completed` or `completed`
+
+### ResourceBooking canceling or deleting
+
+We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed for at least one of the Work Period of the Resource Booking. If at least some work was done and paid we should `close` the Resource Booking in such case.
 
 ### ResourceBooking `startDate` or `endDate` is changed
 
