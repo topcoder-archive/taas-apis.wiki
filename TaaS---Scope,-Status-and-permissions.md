@@ -141,16 +141,17 @@ We have a Resource Booking with Start `1 March 2021` and End `30 March 2021`. An
 ```
 March 2021
 
- Mo Tu We Th Fr Sa Su
-  ˯
-  1  2  3  4  5  6  7    <- Work Period 1 - PAID
-  8  9 10 11 12 13 14    <- Work Period 2 - PAID
- 15 16 17 18 19 20 21    <- Work Period 3 - PAID
- 22 23 24 25 26 27 28    <- Work Period 4 - PAID
- 29 30 31                <- Work Period 5 - NOT paid
-    ˄
+Su Mo Tu We Th Fr Sa  
+    ˯
+    1  2  3  4  5  6    <- Work Period 1 - PAID
+ 7  8  9 10 11 12 13    <- Work Period 2 - PAID
+14 15 16 17 18 19 20    <- Work Period 3 - PAID
+21 22 23 24 25 26 27    <- Work Period 4 - PAID
+28 29 30 31             <- Work Period 5 - NOT paid
+      ˄
 ```
 
-We allow reducing ResourceBooking End to `28 March`. As a result Work Period 5 would be removed, which is fine because it’s not paid yet.
+We allow reducing ResourceBooking End to `24 March`. As a result Work Period 5 would be removed, which is fine because it’s not paid yet.
+And Work Period 4 `daysWorked` would be reduced to `3` (even though we already paid it's fine to reduce `daysWorked` afterward for us).
 
-But we don’t allow reducing ResourceBooking End to `21 March` because this would result in deleting Work Period 4 which was already paid.
+But we don’t allow reducing ResourceBooking End to `20 March` because this would result in deleting Work Period 4 which was already paid.
