@@ -9,6 +9,13 @@
 * launch Date : 29-March-2021
 * https://www.topcoder.com/challenges/2377359a-57f3-449a-bdb9-946c7740f49a
 
+## Topcoder TaaS API - Payment Processing - 3rd Challenge
+* Purpose : Process WP payment for the resource via challenge task
+* launch Date : 31-March-2021
+* https://www.topcoder.com/challenges/2377359a-57f3-449a-bdb9-946c7740f49a
+
+https://www.topcoder.com/challenges/52fd3784-4bff-42f9-8ba8-a8a65db05803
+
 ## Topcoder TaaS API - Work Period Payments - 4th Challenge
 * Purpose : Work Period Payments API
 * launch Date : 05-April-2021
