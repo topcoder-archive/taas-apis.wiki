@@ -88,9 +88,9 @@ taas.jobcandidates and rcrm.candidates.status
 
 We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of the time when ResourceBooking is `assigned` to the job and actively works on it.
 
-### ResourceBooking is "assigned"
+### ResourceBooking is created
 
-Imagine we have a ResourceBooking (i. e. member) assigned for some work from the `1st March 2021` till `30th March 2021`:
+Imagine we created a ResourceBooking for some work from the `1st March 2021` till `30th March 2021`:
 
 ```
      March 2021
@@ -107,7 +107,7 @@ Su Mo Tu We Th Fr Sa
 
 In such case, we have to create for this `ResourceBooking` 5 WorkPeriods to cover all this time.
 
-**Each `WorkPeriod` should ALWAYS represent 1 FULL week from Sunday to Saturday** and `daysWorked` define how many days the member worked at that week.
+**Each `WorkPeriod` should ALWAYS represent 1 FULL week from Sunday to Saturday** and `daysWorked` defines how many days the member worked at that week.
 
 In the situation above, we have to create 5 WorkPeriods:
 ```
