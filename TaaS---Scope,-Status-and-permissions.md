@@ -126,7 +126,7 @@ We should not allow deleting WorkPeriod if we fully or partially paid for it, i.
 
 ### ResourceBooking canceling or deleting
 
-We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed for at least one of the Work Period of the Resource Booking. If at least some work was done and paid we should `close` the Resource Booking in such case.
+We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed for at least one of the Work Period of the Resource Booking. Other words, if at least one Work Period of the Resource Booking has `paymentStatus` as `partially-completed` or `completed`.
 
 ### ResourceBooking `startDate` or `endDate` is changed
 
