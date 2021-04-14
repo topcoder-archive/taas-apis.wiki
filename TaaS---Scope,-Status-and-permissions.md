@@ -109,6 +109,8 @@ In such case, we have to create for this `ResourceBooking` 5 WorkPeriods to cove
 
 **Each `WorkPeriod` should ALWAYS represent 1 FULL week from Sunday to Saturday** and `daysWorked` defines how many days the member worked at that week.
 
+**Sunday** and **Saturday** are treated as days off and should NOT be counted as `daysWorked`. So full week working days would be equal to `5` by default.
+
 In the situation above, we have to create 5 WorkPeriods:
 ```
 1. startDate="2020-02-28" endDate="2020-03-06" daysWorked=5
