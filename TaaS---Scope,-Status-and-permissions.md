@@ -17,8 +17,20 @@ read:project-members for https://github.com/topcoder-platform/taas-apis/issues/1
 
 write:project-members for https://github.com/topcoder-platform/taas-apis/issues/148
 
-***
-`Candidate Status Mapping`
+## Job Candidate Status
+
+| Status | Description |
+|--|--|
+| `open` | Job Candidate is created |
+| `selected` | JS is selected for the Job and corresponding RB is created |
+| `shortlist` | JC is shortlisted in TaaS App |
+| `rejected` | JC is rejected in TaaS App |
+| `cancelled` | JC is cancelled |
+| `interview` | JC is selected for interview in RCRM |
+| `topcoder-rejected` | JC is rejected in RCRM | 
+
+#### Candidate Status Mapping
+
 taas.jobcandidates and rcrm.candidates.status
 
 **Rejected** 
@@ -36,10 +48,7 @@ taas.jobcandidates and rcrm.candidates.status
 * Phone Screening Organised
 * Shortlist
 
-***
-
-
-## Job Candidates - recruit CRM Status Mapping
+#### Job Candidates - recruit CRM Status Mapping
 
 *  taasapp.jobcandidate.status.open  = rcrm.assigned
 *  taasapp.jobcandidate.status.shortlist  = rcrm.shortlist 
