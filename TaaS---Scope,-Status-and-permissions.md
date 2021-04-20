@@ -17,12 +17,12 @@ read:project-members for https://github.com/topcoder-platform/taas-apis/issues/1
 
 write:project-members for https://github.com/topcoder-platform/taas-apis/issues/148
 
-## Job Candidate Status
+## Job Candidate (JC) Status
 
 | Status | Description |
 |--|--|
-| `open` | Job Candidate is created |
-| `selected` | JS is selected for the Job and corresponding RB is created |
+| `open` | JC is created |
+| `selected` | JC is selected for the Job and corresponding RB is created |
 | `shortlist` | JC is shortlisted in TaaS App |
 | `rejected` | JC is rejected in TaaS App |
 | `cancelled` | JC is cancelled |
