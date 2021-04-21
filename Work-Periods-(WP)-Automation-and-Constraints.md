@@ -51,7 +51,6 @@ We should not allow **canceling** Resource Booking or **deleting** if at least o
 - If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then if some weeks are fully removed from the Resource Booking duration we should remove corresponding WoekPeriods.
 - ⚠️ CONSTRAINTS:
   -  we should NOT allow deleting WorkPeriod if the payment for such WorkPeriod was already scheduled or processed, even if partial payment. In such case, if we try to change the dates for the Resource Booking we should return an error.
-  - if some Work Periods have set `daysWorked` we should make sure that with new ResourceBooking start/end dates such `daysWorked` value is possible, or throw error
 
 Example for the CONSTRAINTS:
 
@@ -65,31 +64,13 @@ Su Mo Tu We Th Fr Sa
     1  2  3  4  5  6    <- Work Period 1 - PAID
  7  8  9 10 11 12 13    <- Work Period 2 - PAID
 14 15 16 17 18 19 20    <- Work Period 3 - PAID
-21 22 23 24 25 26 27    <- Work Period 4 - PAID, daysWorked set to `3`
-28 29 30 31             <- Work Period 5 - NOT paid, daysWorked set to `2`
+21 22 23 24 25 26 27    <- Work Period 4 - PAID
+28 29 30 31             <- Work Period 5 - NOT paid
       ˄
 ```
 
-❌ We don't allow reducing ResourceBooking End to `29 March`. 
-- This is because Work Period 5 has `daysWorked=2`, and if reduce RB.endDate to `29 March`, there is only 1 working day left 29 March, which is not possible because we already set that user works `2` days this week.
-
 ✅ We allow reducing ResourceBooking End to `24 March`. 
 - As a result Work Period 5 would be fully removed, which is fine because it’s not paid yet.
-- Also, it's fine for Work Period 4 which has `daysWorked=3` as we still can fit 3 days until `24 March`.
-
-❌ We don't allow reducing ResourceBooking End to `23 March`. 
-- This is because Work Period 4 has `daysWorked=3`, and if reduce RB.endDate to `23 March`, there are only 2 working days left 22 and 23 March, which is not possible because we already set that user worked `3` days.
 
 ❌ We don't allow reducing ResourceBooking End to `20 March`. 
 - This is because this would result in deleting Work Period 4 which was already paid.
-
-### Work Periods Timezone
-
-At the moment Resource Bookings `startDate` and `endDate` could be stored in any timezone. In the UI they are displayed in the browser timezone.
-
-But Work Periods should be always the same timezone, because if we show them in different timezones, then some users would see different weeks depend on their timezone:
-- Starday - Friday
-- Sunday - Saturday
-- Monday - Sunday
-
-To overcome this, we would always calculate and show WorkPeriods in a single timezone `EDT`.
