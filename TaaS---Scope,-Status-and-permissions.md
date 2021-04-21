@@ -60,7 +60,7 @@ taas.jobcandidates and rcrm.candidates.status
 | ------------- |:-------------:        |      :-----: |:-----: |
 |Job creation      | No | No |        Yes      |      No       |
 | Candidate assign      | Yes (via Zap)     |   No |     No         |              
-| Candidate shortlist | Yes (via Zap)      |  Yes (via Zap)   |   No           |
+| Candidate shortlist | Yes (via Zap)  - status=interview in taas-app    |  Yes (via Zap)   |   No           |
 | Candidate reject | Yes (via Zap)      |  Yes (via Zap)   |   No           |              
 | Candidate selected | Yes (via Zap)      |  No   |   No           |  
 | ResourceBooking | Yes (via Zap)      |  No   |   No           |              
