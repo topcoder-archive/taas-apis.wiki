@@ -56,7 +56,7 @@ We should not allow **canceling** Resource Booking or **deleting** if at least o
 - ⚠️ CONSTRAINTS:
   -  we should NOT allow deleting WorkPeriod if the payment for such WorkPeriod was already in-progress or completed, even if partial payment. In such case, if we try to change the dates for the Resource Booking we should return an error.
 
-Example for the CONSTRAINTS:
+#### Examples for the CONSTRAINTS:
 
 We have a Resource Booking with Start `1 March 2021` and End `30 March 2021`. And we have 5 corresponding Work Periods: 4 already paid, and 1 not yet paid.
 
