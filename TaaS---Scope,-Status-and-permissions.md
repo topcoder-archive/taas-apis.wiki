@@ -166,14 +166,3 @@ We allow reducing ResourceBooking End to `24 March`. As a result Work Period 5 w
 And Work Period 4 `daysWorked` would be reduced to `3` (even though we already paid it's fine to reduce `daysWorked` afterward for us).
 
 But we don’t allow reducing ResourceBooking End to `20 March` because this would result in deleting Work Period 4 which was already paid.
-
-### Work Periods Timezone
-
-At the moment Resource Bookings `startDate` and `endDate` could be stored in any timezone. In the UI they are displayed in the browser timezone.
-
-But Work Periods should be always the same timezone, because if we show them in different timezones, then some users would see different weeks depend on their timezone:
-- Starday - Friday
-- Sunday - Saturday
-- Monday - Sunday
-
-To overcome this, we would always calculate and show WorkPeriods in a single timezone `EDT`.
