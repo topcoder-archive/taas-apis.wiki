@@ -1,6 +1,6 @@
 ## Work Period (WP) Automation and Constraints
 
-We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of the time when ResourceBooking is `assigned` to the job and actively works on it.
+We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of time between Resource Bookings start and end dates.
 
 ### ResourceBooking is created
 
@@ -19,7 +19,7 @@ Su Mo Tu We Th Fr Sa
       ˄
 ```
 
-In such case, we have to create for this `ResourceBooking` 5 WorkPeriods to cover all this time.
+In such a case, we have to create for this `ResourceBooking` 5 WorkPeriods to cover all this time.
 
 Each `WorkPeriod` should ALWAYS represent 1 FULL week from **Sunday** to **Saturday**.
 
@@ -38,11 +38,11 @@ If ResourceBooking was created without `startDate` or `endDate` Work Periods wou
 
 ### WorkPeriod deleting
 
-We should not allow deleting WorkPeriod if we fully or partially paid for it, i. e. if its `paymentStatus` is `partially-completed` or `completed`
+We should not allow deleting WorkPeriod if we fully or partially paid for it or if the payment is in progress. This means that if any associated WorkPeriodsPayment has status `completed` or `in-progress` we should not be able to remove WorkPeriod.
 
 ### ResourceBooking canceling or deleting
 
-We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed for at least one of the Work Period of the Resource Booking. Other words, if at least one Work Period of the Resource Booking has `paymentStatus` as `partially-completed` or `completed`.
+We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed or in progress for at least one of the Work Period of the Resource Booking. In other words, if at least one Work Period has associated WorkPeriodPayment with status `completed` or `in-progress`.
 
 ### ResourceBooking `startDate` or `endDate` is changed
 
