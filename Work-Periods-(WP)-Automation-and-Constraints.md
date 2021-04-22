@@ -47,10 +47,14 @@ We should not allow **canceling** Resource Booking or **deleting** if at least o
 ### ResourceBooking `startDate` or `endDate` is changed
 
 - Once `startDate` or `endDate` is set, we don't allow removing them. Because we if remove dates, we have to remove all corresponding WorkPeriods.
-- If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then no problem. We just create new WorkPeriods if new weeks added to the Resource Booking.
-- If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then if some weeks are fully removed from the Resource Booking duration we should remove corresponding WoekPeriods.
+- If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then no problem. 
+  - We just create new WorkPeriods if new weeks added to the Resource Booking.
+  - If some WorkPeriod has `daysWorked` set, we don't update it.
+- If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then 
+  - if some weeks are fully removed from the Resource Booking duration we should remove corresponding WoekPeriods.
+  - if some WorkPeriod has `daysWorked` set (not `null`) then we have to make sure that such `daysWorked` is a possible value. If currently set `daysWorked` is not possible - we have to update it to maximal possible as per new Resource Booking `startDate`/`endDate`.
 - ⚠️ CONSTRAINTS:
-  -  we should NOT allow deleting WorkPeriod if the payment for such WorkPeriod was already scheduled or processed, even if partial payment. In such case, if we try to change the dates for the Resource Booking we should return an error.
+  -  we should NOT allow deleting WorkPeriod if the payment for such WorkPeriod was already in-progress or completed, even if partial payment. In such case, if we try to change the dates for the Resource Booking we should return an error.
 
 Example for the CONSTRAINTS:
 
@@ -64,13 +68,17 @@ Su Mo Tu We Th Fr Sa
     1  2  3  4  5  6    <- Work Period 1 - PAID
  7  8  9 10 11 12 13    <- Work Period 2 - PAID
 14 15 16 17 18 19 20    <- Work Period 3 - PAID
-21 22 23 24 25 26 27    <- Work Period 4 - PAID
-28 29 30 31             <- Work Period 5 - NOT paid
+21 22 23 24 25 26 27    <- Work Period 4 - PAID, `daysWorked` is set to `5`
+28 29 30 31             <- Work Period 5 - NOT paid, `daysWorked` is set to `2`
       ˄
 ```
 
+✅ We allow reducing ResourceBooking End to `29 March`. 
+- Work Period 5 `daysWorked=2` would be updated to `1` to fit the new `endDate` of the Resource Booking
+
 ✅ We allow reducing ResourceBooking End to `24 March`. 
 - As a result Work Period 5 would be fully removed, which is fine because it’s not paid yet.
+- Also, Work Period 4 `daysWorked=5` would be updated to `3` to fit the new `endDate` of the Resource Booking
 
 ❌ We don't allow reducing ResourceBooking End to `20 March`. 
 - This is because this would result in deleting Work Period 4 which was already paid.
