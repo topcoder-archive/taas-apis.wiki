@@ -90,7 +90,7 @@ We count as `daysWorked` all the days inside Work Periods which are:
 - working days (not Sunday or Saturday)
 - which are between `startDate` and `endDate` of the Resource Booking
 
-For example, we have a Resource Booking with Start `5 March 2021` and End `30 March 2021
+For example, we have a Resource Booking with Start `5 March 2021` and End `30 March 2021`
 
 ```
 March 2021
