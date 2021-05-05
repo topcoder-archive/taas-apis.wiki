@@ -18,10 +18,11 @@
 | `cancelled` | JC is cancelled |
 | `interview` | JC is selected for interview in RCRM |
 | OLD-Status | Description |
-`|IGNORE THESE|NO LONGER USED|`
-`| `topcoder-rejected` | JC is rejected in RCRM | `
-`| `shortlist` | JC is shortlisted in TaaS App | `
-`| `rejected` | JC is rejected in TaaS App |`
+
+**Deprecated - ignore**
+`topcoder-rejected` JC is rejected in RCRM 
+`shortlist` JC is shortlisted in TaaS App 
+`rejected` JC is rejected in TaaS App
 
 Ignore above 3, it's no longer used.
 
