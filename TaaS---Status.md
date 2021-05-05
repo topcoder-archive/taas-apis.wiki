@@ -17,14 +17,12 @@
 | `Placed` | JC is placed for the Job, note this gets automatically updated when RB.status = `placed`  |
 | `cancelled` | JC is cancelled |
 | `interview` | JC is selected for interview in RCRM |
-| OLD-Status | Description |
 
 **Deprecated - ignore**
-`topcoder-rejected` JC is rejected in RCRM 
-`shortlist` JC is shortlisted in TaaS App 
-`rejected` JC is rejected in TaaS App
+|`topcoder-rejected` JC is rejected in RCRM |
+|`shortlist` JC is shortlisted in TaaS App |
+|`rejected` JC is rejected in TaaS App|
 
-Ignore above 3, it's no longer used.
 
 ## Resource Booking (RB) Status
 
