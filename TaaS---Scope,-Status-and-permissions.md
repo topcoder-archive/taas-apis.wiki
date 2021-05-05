@@ -90,15 +90,6 @@ No longer used - ignore
 | `closed` | RB has completed its work for the Job and is closed (non-active) now. | - |
 | `cancelled` | RB was cancelled together with the Job **before actual start**. In case resource did at least some part of the job, we should use status `closed`. | Not allowed if some payment was already done for any WorkPeriod. |
 
-## Work Period (WP) Payment Status
-
-| Status | Description |
-|--|--|
-| `pending ` | Payment is not done yet. |
-| `partially-completed` | Payment is completed partially. |
-| `completed ` | Payment is fully completed. |
-| `cancelled` | Payment was done at first but cancelled after. |
-
 ## Work Period (WP) Automation and Constraints
 
 We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of the time when ResourceBooking is `assigned` to the job and actively works on it.
