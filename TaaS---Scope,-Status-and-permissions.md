@@ -86,7 +86,7 @@ No longer used - ignore
 
 | Status | Description | Constraints |
 |--|--|--|
-| `assigned` | RB is assigned to the job (and can actively work on it). | - |
+| `placed` | RB is placed to the job (and can actively work on it). | - |
 | `closed` | RB has completed its work for the Job and is closed (non-active) now. | - |
 | `cancelled` | RB was cancelled together with the Job **before actual start**. In case resource did at least some part of the job, we should use status `closed`. | Not allowed if some payment was already done for any WorkPeriod. |
 
