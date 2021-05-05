@@ -56,10 +56,11 @@ taas.jobcandidates and rcrm.candidates.status
 #### Job Candidates - recruit CRM Status Mapping
 
 *  taasapp.jobcandidate.status.open  = rcrm.assigned
-*  taasapp.jobcandidate.status.shortlist  = rcrm.shortlist 
 *  taasapp.jobcandidate.status.selected = rcrm.placed
-*  taasapp.jobcandidate.status.rejected = rcrm.rejected
 
+No longer used - ignore
+*  taasapp.jobcandidate.status.rejected = rcrm.rejected
+*  taasapp.jobcandidate.status.shortlist  = rcrm.shortlist 
 
 |        | Recruit CRM           | TaaS App | Connect-app |
 | ------------- |:-------------:        |      :-----: |:-----: |
