@@ -4,7 +4,7 @@
 |--|--|
 | `in-review` | Job is created by the Customer and waiting for the Topcoder staff to approve it. |
 | `sourcing` | Job is reviewed by Topcoder staff and we are looking for the resources to fulfill the needs. |
-| `assigned` | All the resources needed for the job are placed. i,e if 2 positions are open for a job then 2 positions are placed|
+| `assigned` | All the resources needed for the job are placed. i,e if 2 positions are open for a job then 2 positions are placed. Note: this get automatically updated to `placed` when there's a  match of Sum((Resourcebooking.placed)for the given jobid) = jobid(job.NumPositions) |
 | `closed` | Job is completed and not active anymore. |
 | `cancelled` | Job is cancelled for some reason **before actual start**. In case even part of the Job is done we should use status `closed`. |
 
