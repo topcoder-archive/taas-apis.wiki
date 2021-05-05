@@ -18,10 +18,10 @@
 | `cancelled` | JC is cancelled |
 | `interview` | JC is selected for interview in RCRM |
 | OLD-Status | Description |
-|IGNORE THESE|NO LONGER USED|
-| `topcoder-rejected` | JC is rejected in RCRM | 
-| `shortlist` | JC is shortlisted in TaaS App | 
-| `rejected` | JC is rejected in TaaS App |
+`|IGNORE THESE|NO LONGER USED|`
+`| `topcoder-rejected` | JC is rejected in RCRM | `
+`| `shortlist` | JC is shortlisted in TaaS App | `
+`| `rejected` | JC is rejected in TaaS App |`
 
 Ignore above 3, it's no longer used.
 
@@ -33,6 +33,17 @@ Ignore above 3, it's no longer used.
 | `closed` | RB has completed its work for the Job and is closed (non-active) now. | - |
 | `cancelled` | RB was cancelled together with the Job **before actual start**. In case resource did at least some part of the job, we should use status `closed`. | Not allowed if some payment was already done for any WorkPeriod. |
 
+
+## Work Period (WP) Payment Status
+
+| Status | Description |
+|--|--|
+| `pending ` | Payment is not done yet. |
+| `partially-completed` | Payment is completed partially. |
+| `completed ` | Payment is fully completed. |
+| `cancelled` | Payment was done at first but cancelled after. |
+
+***
 
 #### Candidate Status Mapping
 
