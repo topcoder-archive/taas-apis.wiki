@@ -22,12 +22,14 @@ write:project-members for https://github.com/topcoder-platform/taas-apis/issues/
 | Status | Description |
 |--|--|
 | `open` | JC is created |
-| `selected` | JC is selected for the Job and corresponding RB is created |
-| `shortlist` | JC is shortlisted in TaaS App |
-| `rejected` | JC is rejected in TaaS App |
+| `selected` | JC is selected for the Job  |
+| `Placed` | JC is placed for the Job, note this gets automatically updated when RB.status = `placed`  |
 | `cancelled` | JC is cancelled |
 | `interview` | JC is selected for interview in RCRM |
+
 | `topcoder-rejected` | JC is rejected in RCRM | 
+| `shortlist` | JC is shortlisted in TaaS App | 
+| `rejected` | JC is rejected in TaaS App |
 
 #### Candidate Status Mapping
 
