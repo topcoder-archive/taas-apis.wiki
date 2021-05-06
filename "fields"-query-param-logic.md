@@ -76,7 +76,7 @@ Though as we not always want to get such nested data we would like to keep this 
 
 ### Solution Logic
 
-To achieve this optional behavior, endpoints for getting a list of Resource Bookings `GET /resourceBookings` or one Resource Booking record `GET /resourceBookings/:id` might support "fields" query param with the next logic:
+Endpoints for getting a list of records (like `GET /resourceBookings`) or individual records (like `GET /resourceBookings/:id`) might support "fields" query param with the next logic:
 
 - If "fields" query params is not defined, then we by default we return all the fields from the main model.
 - If "fields" query param is defined, then we return only the fields listed in this query param. For example: `fields=id,projectId` should only return records with fields `id` and `projectId` like this:
