@@ -128,7 +128,7 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
                 // ... other Work Period records
             ]
         },
-        // ... other records
+        // ... other Resource Bookings records
     ]
     ```   
 - We should be also able to return only specific fields from the nested model like Work Periods, by listing the particular fields like this: `fields=id,projectId,workPeriods.id,workPeriods.startDate` would only return `id` and `projectId` from the main model, plus `id` and `startDate` for the nested Work Periods records:
@@ -164,6 +164,6 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
                 // ... other Work Period records
             ]
         },
-        // ... other records
+        // ... other Resource Bookings records
     ]
     ```   
