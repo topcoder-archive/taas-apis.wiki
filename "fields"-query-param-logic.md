@@ -109,7 +109,20 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
         },
         {
             "id": "d38a6223-3f91-4300-9ecb-6e5fee173625",
-            "projectId": 111
+            "projectId": 111,
+            "workPeriods": [
+                {
+                    "startDate": "2021-03-04",
+                    "endDate": "2021-03-10"
+                    // ... all other fields of Work Period record
+                },
+                {
+                    "startDate": "2021-03-11",
+                    "endDate": "2021-03-17"
+                    // ... all other fields of Work Period record
+                },
+                // ... other Work Period records
+            ]
         },
         // ... other records
     ]
@@ -134,7 +147,18 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
         },
         {
             "id": "d38a6223-3f91-4300-9ecb-6e5fee173625",
-            "projectId": 111
+            "projectId": 111,
+            "workPeriods": [
+                {
+                    "id": "57646ff9-1cd3-4d3c-88ba-eb09a395366c",
+                    "startDate": "2021-03-04"
+                },
+                {
+                    "id": "2d5e2a52-e0dd-4cd9-8f4c-7cffa43951d0"                    
+                     "startDate": "2021-03-10"
+                },
+                // ... other Work Period records
+            ]
         },
         // ... other records
     ]
