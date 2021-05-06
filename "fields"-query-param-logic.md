@@ -1,3 +1,5 @@
+### Background
+
 Some models have one to many relations to other models, see [Data Model](https://github.com/topcoder-platform/taas-apis/wiki/TaaS-Data-Model).
 
 For example one Resource Booking record can have multiple Work Periods. When we call endpoint `GET /resourceBookings` we are getting a list of Resource Bookings which looks like this:
@@ -69,6 +71,10 @@ But we might be interested in getting a list of corresponding Work Periods insid
     // ... other records
 ]
 ```
+
+Though as we not always want to get such nested data we would like to keep this optional.
+
+### Solution Logic
 
 To achieve this optional behavior, endpoints for getting a list of Resource Bookings `GET /resourceBookings` or one Resource Booking record `GET /resourceBookings/:id` might support "fields" query param with the next logic:
 
