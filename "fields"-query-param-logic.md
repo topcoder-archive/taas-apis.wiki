@@ -95,11 +95,13 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
             "projectId": 111,
             "workPeriods": [
                 {
+                    "id": "57646ff9-1cd3-4d3c-88ba-eb09a395366c",
                     "startDate": "2021-01-01",
                     "endDate": "2021-01-07"
                     // ... all other fields of Work Period record
                 },
                 {
+                    "id": "2d5e2a52-e0dd-4cd9-8f4c-7cffa43951d0",
                     "startDate": "2021-01-08",
                     "endDate": "2021-01-15"
                     // ... all other fields of Work Period record
@@ -112,11 +114,13 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
             "projectId": 111,
             "workPeriods": [
                 {
+                    "id": "57646ff9-1cd3-4d3c-88ba-eb09a395366d",
                     "startDate": "2021-03-04",
                     "endDate": "2021-03-10"
                     // ... all other fields of Work Period record
                 },
                 {
+                    "id": "2d5e2a52-e0dd-4cd9-8f4c-7cffa43951d1",
                     "startDate": "2021-03-11",
                     "endDate": "2021-03-17"
                     // ... all other fields of Work Period record
@@ -150,11 +154,11 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
             "projectId": 111,
             "workPeriods": [
                 {
-                    "id": "57646ff9-1cd3-4d3c-88ba-eb09a395366c",
+                    "id": "57646ff9-1cd3-4d3c-88ba-eb09a395366d",
                     "startDate": "2021-03-04"
                 },
                 {
-                    "id": "2d5e2a52-e0dd-4cd9-8f4c-7cffa43951d0"                    
+                    "id": "2d5e2a52-e0dd-4cd9-8f4c-7cffa43951d1",                   
                     "startDate": "2021-03-11"
                 },
                 // ... other Work Period records
