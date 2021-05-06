@@ -76,10 +76,11 @@ Though as we not always want to get such nested data we would like to keep this 
 
 ### Solution Logic
 
-Endpoints for getting a list of records (like `GET /resourceBookings`) or individual records (like `GET /resourceBookings/:id`) might support "fields" query param with the next logic:
+Endpoints for getting a list of records (like `GET /resourceBookings`) or individual records (like `GET /resourceBookings/:id`) might support `fields` query param with the next logic:
 
-- If "fields" query params is not defined, then we by default we return all the fields from the main model.
-- If "fields" query param is defined, then we return only the fields listed in this query param. For example: `fields=id,projectId` should only return records with fields `id` and `projectId` like this:
+- If `fields` query params is not defined, then we by default we return all the fields from the main model.
+- If `fields` query param is defined, then we return only the fields listed in this query param. For example: `fields=id,projectId` should only return records with fields `id` and `projectId` like this:
+
     ```js
     [
         {
@@ -93,7 +94,8 @@ Endpoints for getting a list of records (like `GET /resourceBookings`) or indivi
         // ... other records
     ]
     ```
-- To return nested model records we have to explicitly list it in the "fields" list. For example: `fields=id,projectId,workPeriods` should only return records with fields `id` and `projectId` and `workPeriods` field with the list of associated Work Periods:
+- To return nested model records we have to explicitly list it in the `fields` list. For example: `fields=id,projectId,workPeriods` should only return records with fields `id` and `projectId` and `workPeriods` field with the list of associated Work Periods:
+
     ```js
     [
         {
@@ -137,7 +139,9 @@ Endpoints for getting a list of records (like `GET /resourceBookings`) or indivi
         // ... other Resource Bookings records
     ]
     ```   
+
 - We should be also able to return only specific fields from the nested model like Work Periods, by listing the particular fields like this: `fields=id,projectId,workPeriods.id,workPeriods.startDate` would only return `id` and `projectId` from the main model, plus `id` and `startDate` for the nested Work Periods records:
+
     ```js
     [
         {
