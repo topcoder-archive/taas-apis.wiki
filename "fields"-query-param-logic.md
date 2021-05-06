@@ -155,7 +155,7 @@ To achieve this optional behavior, endpoints for getting a list of Resource Book
                 },
                 {
                     "id": "2d5e2a52-e0dd-4cd9-8f4c-7cffa43951d0"                    
-                     "startDate": "2021-03-10"
+                    "startDate": "2021-03-11"
                 },
                 // ... other Work Period records
             ]
