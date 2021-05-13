@@ -60,6 +60,10 @@ https://www.topcoder.com/challenges/acb9d8ea-6960-4016-a844-9970bc9c58f5?tab=det
 
 https://marvelapp.com/prototype/921gg0f/screen/73987504
 
+## Marvelapp Design - admin app
+
+https://marvelapp.com/prototype/g6g2jh7/screen/78212448
+
 ## Recruit CRM API
 
 https://docs.recruitcrm.io/docs/rcrm-api-reference/reference/Public-API.v1.json
