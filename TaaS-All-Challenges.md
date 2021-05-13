@@ -51,3 +51,7 @@
 ## Marvelapp Design
 
 https://marvelapp.com/prototype/921gg0f/screen/73987504
+
+## Recruit CRM API
+
+https://docs.recruitcrm.io/docs/rcrm-api-reference/reference/Public-API.v1.json
