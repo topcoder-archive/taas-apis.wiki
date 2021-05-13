@@ -1,3 +1,11 @@
+## Topcoder ES re-design for WP/WPP under RB
+
+* Challenge Title: TopCoder TaaS API - Get Resource Bookings together with Work Periods
+* Purpose : ES re-design to accomodate taas-admin UI (Wp/Wpp nested under RB)
+* Launch Date : 06-May-2021
+
+https://www.topcoder.com/challenges/acb9d8ea-6960-4016-a844-9970bc9c58f5?tab=details
+
 ## Topcoder WorkPeriod - 1st Challenge.
 * Challenge Title: Topcoder TaaS API - Work Periods.
 * Purpose : Create Workperiod 
