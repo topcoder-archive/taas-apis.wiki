@@ -1,3 +1,18 @@
+## taas-admin frontend integration - iteration 2
+* Challenge Title: Topcoder TaaS Admin App - Work Periods - part 2
+* Launch Date : 04-Jun-2021
+* https://www.topcoder.com/challenges/264d6346-3fd0-434e-bed9-c06b1ddbd9fd
+
+## taas-admin bulk payment endpoint
+* Challenge Title: Topcoder TaaS API - Payments - Batch Endpoints
+* Launch Date : 25-May-2021
+* https://www.topcoder.com/challenges/aa2758b2-7a53-4662-9331-e1e9f55066d3
+
+## taas-admin bulk payment scheduler 
+ * Challenge Title: Topcoder TaaS API - Batch Payments - Part 1 - Scheduler
+ * Launch Date : 25-May-2021
+ * https://www.topcoder.com/challenges/3dbe253c-d6f0-456a-bd21-8e3e211143fc
+
 ## Topcoder ES re-design for WP/WPP under RB
 
 * Challenge Title: TopCoder TaaS API - Get Resource Bookings together with Work Periods
@@ -6,7 +21,7 @@
 
 https://www.topcoder.com/challenges/acb9d8ea-6960-4016-a844-9970bc9c58f5?tab=details
 
-## Topcoder WorkPeriod - 1st Challenge.
+## Topcoder WorkPeriod -- iteration 1
 * Challenge Title: Topcoder TaaS API - Work Periods.
 * Purpose : Create Workperiod 
 * Launch Date : 25-Mar-2021
