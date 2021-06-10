@@ -2,6 +2,12 @@
 
 We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of time between Resource Bookings' start and end dates.
 
+General rules for Work Periods:
+- Work Periods should be created, updated, deleted automatically for the Resource Bookoings, based on the Resource Bookings start/end dates
+- For each Work Period we have to calculated `daysWorked` automatically to reflect how many working days fit that particular week based on the Resource Bookings start/end dates
+- We should be able to manually update `daysWorked` using endpoints to some other values other than set automatically
+- When we change Resource Bookings start/end dates, we should not re-calculate `daysWorked` for the Work Periods expect for the first and last Work Period if `daysWorked` changed for them because of the changing of the start/end dates for the Resource Booking
+
 ### ResourceBooking is created
 
 Imagine we created a ResourceBooking for some work from the `1st March 2021` till `30th March 2021`:
