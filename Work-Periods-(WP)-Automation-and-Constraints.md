@@ -47,12 +47,12 @@ We should not allow **canceling** Resource Booking or **deleting** if at least o
 ### ResourceBooking `startDate` or `endDate` is changed
 
 - Once `startDate` or `endDate` is set, we don't allow removing them. Because we if remove dates, we have to remove all corresponding WorkPeriods.
-- If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then no problem. 
-  - We just create new WorkPeriods if new weeks added to the Resource Booking.
-  - If some WorkPeriod has `daysWorked` set, we don't update it.
-- If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then 
-  - if some weeks are fully removed from the Resource Booking duration we should remove corresponding WoekPeriods.
-  - if some WorkPeriod has `daysWorked` set (not `null`) then we have to make sure that such `daysWorked` is a possible value. If currently set `daysWorked` is not possible - we have to update it to maximal possible as per new Resource Booking `startDate`/`endDate`.
+- If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then: 
+  - For all existent Work Periods DO NOT recalcualte `daysWorked`
+  - Just create new WorkPeriods if new weeks added to the Resource Booking, and calculated `daysWorked` for them
+- If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then:
+  - if some weeks are fully removed from the Resource Booking duration we should remove corresponding WoekPeriods
+  - if currently set `daysWorked` is not possible - we have to update it to maximal possible as per new Resource Booking `startDate`/`endDate`.
 - ⚠️ CONSTRAINTS:
   -  we should NOT allow deleting WorkPeriod if the payment for such WorkPeriod was already in-progress or completed, even if partial payment. In such case, if we try to change the dates for the Resource Booking we should return an error.
 
