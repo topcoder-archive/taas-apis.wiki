@@ -1,6 +1,6 @@
 ## Work Period (WP) Automation and Constraints
 
-We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of time between Resource Bookings start and end dates.
+We have to keep Work Periods in sync with data in Resource Bookings because Work Periods represent the weeks of time between Resource Bookings' start and end dates.
 
 ### ResourceBooking is created
 
@@ -21,20 +21,20 @@ Su Mo Tu We Th Fr Sa
 
 In such a case, we have to create for this `ResourceBooking` 5 WorkPeriods to cover all this time.
 
-Each `WorkPeriod` should ALWAYS represent 1 FULL week from **Sunday** to **Saturday**.
+**Each `WorkPeriod` should ALWAYS represent 1 FULL week from Sunday to Saturday** and `daysWorked` defines how many days the member worked at that week.
+
+**Sunday** and **Saturday** are treated as days off and should NOT be counted as `daysWorked`. So full week working days would be equal to `5` by default.
 
 In the situation above, we have to create 5 WorkPeriods:
 ```
-1. startDate="2020-02-28" endDate="2020-03-06" daysWorked=null
-2. startDate="2020-03-07" endDate="2020-03-13" daysWorked=null
-3. startDate="2020-03-14" endDate="2020-03-20" daysWorked=null
-4. startDate="2020-03-21" endDate="2020-03-27" daysWorked=null
-5. startDate="2020-03-28" endDate="2020-04-03" daysWorked=null
+1. startDate="2020-02-28" endDate="2020-03-06" daysWorked=5
+2. startDate="2020-03-07" endDate="2020-03-13" daysWorked=5
+3. startDate="2020-03-14" endDate="2020-03-20" daysWorked=5
+4. startDate="2020-03-21" endDate="2020-03-27" daysWorked=5
+5. startDate="2020-03-28" endDate="2020-04-03" daysWorked=2
 ```
 
-NOTE, that during creating Work Periods we should NOT set `daysWorked` and should keep it as `null`. This means that days worked should be treated normally as per Resource Booking start/end dates.
-
-If ResourceBooking was created without `startDate` or `endDate` Work Periods would not be created, because we don't know for which period we should create them.
+NOTE, that `WorkPeriod` 5 represents the FULL week from `Sunday 28 March` till `Satruday 3 April`, but we set that in that week member worked only 2 days, because `ResourceBooking` was assigned only until 30 March.
 
 ### WorkPeriod deleting
 
