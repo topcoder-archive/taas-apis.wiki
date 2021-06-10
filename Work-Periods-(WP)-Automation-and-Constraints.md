@@ -119,25 +119,3 @@ Su Mo Tu We Th Fr Sa
 28 29 30 31             <- Work Period 4, `daysWorked=2` (this Work Period has been created)
       ˄
 ```
-
-### Default Days Worked calucalation
-
-We don't set `daysWorked` for Work Periods when creating them. But if we want to process a payment and a manager didn't specify the `daysWorked` we would have to calculate its default value based on the Resource Booking `startDate` and `endDate` using the next logic.
-We count as `daysWorked` all the days inside Work Periods which are:
-- working days (not Sunday or Saturday)
-- which are between `startDate` and `endDate` of the Resource Booking
-
-For example, we have a Resource Booking with Start `5 March 2021` and End `30 March 2021`
-
-```
-March 2021
-
-Su Mo Tu We Th Fr Sa  
-                ˯
-    1  2  3  4  5  6    <- default "daysWorked" = 1
- 7  8  9 10 11 12 13    <- default "daysWorked" = 5
-14 15 16 17 18 19 20    <- default "daysWorked" = 5
-21 22 23 24 25 26 27    <- default "daysWorked" = 5
-28 29 30 31             <- default "daysWorked" = 2
-      ˄
-```
