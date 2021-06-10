@@ -27,11 +27,11 @@ In such a case, we have to create for this `ResourceBooking` 5 WorkPeriods to co
 
 In the situation above, we have to create 5 WorkPeriods:
 ```
-1. startDate="2020-02-28" endDate="2020-03-06" daysWorked=5
-2. startDate="2020-03-07" endDate="2020-03-13" daysWorked=5
-3. startDate="2020-03-14" endDate="2020-03-20" daysWorked=5
-4. startDate="2020-03-21" endDate="2020-03-27" daysWorked=5
-5. startDate="2020-03-28" endDate="2020-04-03" daysWorked=2
+1. startDate="2020-02-28" endDate="2020-03-06" daysWorked=5 daysPaid=0
+2. startDate="2020-03-07" endDate="2020-03-13" daysWorked=5 daysPaid=0
+3. startDate="2020-03-14" endDate="2020-03-20" daysWorked=5 daysPaid=0
+4. startDate="2020-03-21" endDate="2020-03-27" daysWorked=5 daysPaid=0
+5. startDate="2020-03-28" endDate="2020-04-03" daysWorked=2 daysPaid=0
 ```
 
 NOTE, that `WorkPeriod` 5 represents the FULL week from `Sunday 28 March` till `Satruday 3 April`, but we set that in that week member worked only 2 days, because `ResourceBooking` was assigned only until 30 March.
