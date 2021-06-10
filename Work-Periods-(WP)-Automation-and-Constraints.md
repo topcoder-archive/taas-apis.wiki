@@ -4,9 +4,9 @@ We have to keep Work Periods in sync with data in Resource Bookings because Work
 
 General rules for Work Periods:
 - Work Periods should be created, updated, deleted automatically for the Resource Bookoings, based on the Resource Bookings start/end dates
-- For each Work Period we have to calculated `daysWorked` automatically to reflect how many working days fit that particular week based on the Resource Bookings start/end dates
+- For each Work Period we have to calculated `daysWorked` automatically to reflect how many working days fit that particular week based on the Resource Bookings start/end dates (see section [ResourceBooking is created](https://github.com/topcoder-platform/taas-apis/wiki/Work-Periods-(WP)-Automation-and-Constraints#resourcebooking-is-created) for details)
 - We should be able to manually update `daysWorked` using endpoints to some other values other than set automatically
-- When we change Resource Bookings start/end dates, we should not re-calculate `daysWorked` for the Work Periods expect for the first and last Work Period if `daysWorked` changed for them because of the changing of the start/end dates for the Resource Booking
+- When we change Resource Bookings start/end dates, we should not re-calculate `daysWorked` for the Work Periods expect for the first and last Work Period if `daysWorked` changed for them because of the changing of the start/end dates for the Resource Booking (see section [ResourceBooking `startDate` or `endDate` is changed](https://github.com/topcoder-platform/taas-apis/wiki/Work-Periods-%28WP%29-Automation-and-Constraints/_edit#resourcebooking-startdate-or-enddate-is-changed) for details)
 
 ### ResourceBooking is created
 
