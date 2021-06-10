@@ -99,7 +99,7 @@ Su Mo Tu We Th Fr Sa
 28 29 30 31             
 ```
 
-And we change `startDate` to `8 March 2021` and `endDate` to `30 March 2021`, this would lead to the next situation:
+And we change `startDate` to `9 March 2021` and `endDate` to `30 March 2021`, this would lead to the next situation:
 
 ```
 March 2021
