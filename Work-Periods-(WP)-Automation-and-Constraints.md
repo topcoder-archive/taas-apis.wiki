@@ -48,7 +48,8 @@ We should not allow **canceling** Resource Booking or **deleting** if at least o
 
 - Once `startDate` or `endDate` is set, we don't allow removing them. Because we if remove dates, we have to remove all corresponding WorkPeriods.
 - If we extend the duration of Resource Booking by making `startDate` earlier or `endDate` later, then: 
-  - For all existent Work Periods DO NOT recalcualte `daysWorked`
+  - For existent Work Periods which are in the middle for time period DO NOT recalculate `daysWorked`
+  - For the first and last existent Work Periods we have to recalculate `daysWorked` if it's changed due to `startDate` or `endDate` change
   - Just create new WorkPeriods if new weeks added to the Resource Booking, and calculated `daysWorked` for them
 - If we reduce the duration of Resource Booking by making `startDate` later or `endDate` earlier, then:
   - if some weeks are fully removed from the Resource Booking duration we should remove corresponding WoekPeriods
@@ -82,6 +83,36 @@ Su Mo Tu We Th Fr Sa
 
 ❌ We don't allow reducing ResourceBooking End to `20 March`. 
 - This is because this would result in deleting Work Period 4 which was already paid.
+
+Imagine we have a Resource Booking from `11 March 2021` till `23 March 2021`:
+
+```
+March 2021
+
+Su Mo Tu We Th Fr Sa      
+    1  2  3  4  5  6
+             ˯    
+ 7  8  9 10 11 12 13    <- Work Period 1, `daysWorked=2` (2 is maximum working days, were set automatically)
+14 15 16 17 18 19 20    <- Work Period 2, `daysWorked=3` (imagine manager set working days to `3` event though it's possible to have `5`)
+21 22 23 24 25 26 27    <- Work Period 3, `daysWorked=2` (imagine manager set working days to `2` event though it's possible to have `4`)
+             ˄
+28 29 30 31             
+```
+
+And we change `startDate` to `8 March 2021` and `endDate` to `30 March 2021`, this would lead to the next situation:
+
+```
+March 2021
+
+Su Mo Tu We Th Fr Sa      
+    1  2  3  4  5  6
+       ˯         
+ 7  8  9 10 11 12 13    <- Work Period 1, `daysWorked=4` (updated to `4`, because it was the first WorkPeriod and it have to be recalcualted)
+14 15 16 17 18 19 20    <- Work Period 2, `daysWorked=3` (stays as it was before as `3` - we don't update Work Period in the middle)
+21 22 23 24 25 26 27    <- Work Period 3, `daysWorked=5` (as this was the last Work Period, we recalculated days worked for it)             
+28 29 30 31             <- Work Period 4, `daysWorked=2` (this Work Period has been created)
+      ˄
+```
 
 ### Default Days Worked calucalation
 
