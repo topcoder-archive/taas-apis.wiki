@@ -44,11 +44,11 @@ NOTE, that `WorkPeriod` 5 represents the FULL week from `Sunday 28 March` till `
 
 ### WorkPeriod deleting
 
-We should not allow deleting WorkPeriod if we fully or partially paid for it or if the payment is in progress. This means that if any associated WorkPeriodsPayment has status `completed` or `in-progress` we should not be able to remove WorkPeriod.
+We should not allow deleting WorkPeriod if we fully or partially paid for it or if the payment is in progress. This means that if any associated WorkPeriodsPayment has status `completed`, `in-progress` or `scheduled` we should not be able to remove WorkPeriod.
 
 ### ResourceBooking canceling or deleting
 
-We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed or in progress for at least one of the Work Period of the Resource Booking. In other words, if at least one Work Period has associated WorkPeriodPayment with status `completed` or `in-progress`.
+We should not allow **canceling** Resource Booking or **deleting** if at least one payment was already processed or in progress for at least one of the Work Period of the Resource Booking. In other words, if at least one Work Period has associated WorkPeriodPayment with status `completed`, `in-progress` or `scheduled`.
 
 ### ResourceBooking `startDate` or `endDate` is changed
 
