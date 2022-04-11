@@ -34,7 +34,7 @@
 
 
 ## Emails for Customers
-01  	Your Topcoder talent request confirmation (HTML)
+### 01  	Your Topcoder talent request confirmation (HTML)
 
 Headline - Your Request is Confirmed
 Speech bubble - Talent Request Confirmed
@@ -48,7 +48,7 @@ Thanks for your request. We look forward to bringing you awesome freelance talen
 The Topcoder Team
 
 
-02	New job added to your Topcoder team (HTML)
+### 02	New job added to your Topcoder team (HTML)
 
 Headline - Update
 Speech bubble - New Job Added to Your Team
@@ -61,7 +61,7 @@ Thanks!
 The Topcoder Team
 
 
-03	You have candidates to review (HTML)
+### 03	You have candidates to review (HTML)
 
 Headline - Your Candidates
 Speech bubble - Here are Your Candidates Awaiting Review
@@ -76,7 +76,7 @@ Thanks!
 The Topcoder Team
 
 
-04	Interview reminder: Your Topcoder interview is coming up (HTML)
+### 04	Interview reminder: Your Topcoder interview is coming up (HTML)
 
 Headline - Interview Coming Up
 Speech bubble - Reminder: You Have an Upcoming Interview
@@ -92,7 +92,7 @@ Candidate resume and profile
 Can’t wait to hear how it goes,
 The Topcoder Team
 
-05	Interview complete - here’s what to do next (HTML)
+### 05	Interview complete - here’s what to do next (HTML)
 
 Headline - Next Steps with Your Candidate
 Speech bubble - Interview Complete, What To Do Next
@@ -110,7 +110,7 @@ Any issues with this interview? Please contact us here.
 Thanks!
 The Topcoder Team
 
-06 	Reminder: Take action to reserve your talent (HTML)
+### 06 	Reminder: Take action to reserve your talent (HTML)
 
 Headline - Reminder: Ghosting Is Not Cool
 Speech bubble - Take Action on This Candidate
@@ -126,7 +126,7 @@ Any issues? Please contact us here.
 Thanks!
 The Topcoder Team
 
-07  	Your Topcoder talent is confirmed! How to start working with them. (HTML)
+### 07  	Your Topcoder talent is confirmed! How to start working with them. (HTML)
 
 Headline - Get Excited
 Speech bubble - Your Topcoder Talent is Confirmed
@@ -138,7 +138,7 @@ Pop the metaphorical champagne. Your Topcoder talent is officially confirmed! Th
 	Thanks!
 The Topcoder Team
 
-08	Reminder: 3 weeks left for your Topcoder Freelancer(s)  (HTML)
+### 08	Reminder: 3 weeks left for your Topcoder Freelancer(s)  (HTML)
 
 Headline - Reminder
 Speech bubble - Work End Date Approaching
@@ -154,7 +154,7 @@ To check the end date for any talent on your team, log in to your account and he
 
 ## Emails for Members
 
-01  	Client has viewed your Topcoder profile (HTML)
+### 01  	Client has viewed your Topcoder profile (HTML)
 
 Headline - Update on Your Application
 Speech bubble - Client Has Viewed Your Profile
@@ -167,7 +167,7 @@ Thanks!
 The Topcoder Team
 
 
-02	Reminder: Interview coming up (HTML)
+### 02	Reminder: Interview coming up (HTML)
 
 Headline - Reminder: Interview with Client
 Speech bubble - You Have an Upcoming Interview
@@ -180,6 +180,9 @@ Good luck at the interview!
 The Topcoder Team
 
 Emails for DevOps
-01	Topcoder - Interviews overlapping (HTML)
+### 01	Topcoder - Interviews overlapping (HTML)
 
-02	Topcoder - Job Candidate {{userHandle}} Selected for {{jobTitle}} in Team {{teamName}} (HTML)
+### 02	Topcoder - Job Candidate {{userHandle}} Selected for {{jobTitle}} in Team {{teamName}} (HTML)
+
+`Please refer the detailed requirement document for more details:`
+https://docs.google.com/spreadsheets/d/1LvcPNlTdRpWk5RP_qBNMYGCzK2gYV0Va3PPM-Hq-bzk/edit?usp=sharing
